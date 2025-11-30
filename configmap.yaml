@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: clickhouse-config
+  namespace: clickhouse
+data:
+  users.xml: |
+    <yandex>
+      <users>
+        <!-- Пользователи будут добавлены из Secret -->
+      </users>
+    </yandex>
